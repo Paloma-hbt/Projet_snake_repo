@@ -15,3 +15,6 @@ struct Snake
     Direction direction ;
     int score {0};
 };
+
+void initialisation_snake(Snake& serpent, Position depart, int taille) ;
+void deplacerTete(Snake& serpent) ;

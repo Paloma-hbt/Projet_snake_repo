@@ -13,4 +13,4 @@ struct Plateau
 };
 
 
-
+void draw(Plateau const& plateau) ;
