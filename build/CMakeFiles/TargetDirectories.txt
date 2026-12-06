@@ -1,0 +1,3 @@
+C:/Users/palom/OneDrive/IMAC/Info-prog_algo/C++/Projet_snake/build/CMakeFiles/snake.dir
+C:/Users/palom/OneDrive/IMAC/Info-prog_algo/C++/Projet_snake/build/CMakeFiles/edit_cache.dir
+C:/Users/palom/OneDrive/IMAC/Info-prog_algo/C++/Projet_snake/build/CMakeFiles/rebuild_cache.dir
