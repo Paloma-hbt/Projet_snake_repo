@@ -32,5 +32,3 @@ void deplacerTete(Snake& serpent)
         serpent.body.pop_back() ;
     }
 }
-
-int x ;
