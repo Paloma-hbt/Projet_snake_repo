@@ -17,4 +17,5 @@ struct Snake
 };
 
 void initialisation_snake(Snake& serpent, Position depart, int taille) ;
+bool est_corps(Snake const& serpent, Position const& point) ;
 void deplacerTete(Snake& serpent) ;

@@ -53,10 +53,10 @@ RM = C:\Winlibs\mingw64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake
+CMAKE_SOURCE_DIR = C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build
+CMAKE_BINARY_DIR = C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build
 
 #=============================================================================
 # Directory level rules for the build root directory
@@ -84,14 +84,14 @@ clean: CMakeFiles/snake.dir/clean
 CMakeFiles/snake.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles --progress-num=1,2,3,4 "Built target snake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles --progress-num=1,2,3,4 "Built target snake"
 .PHONY : CMakeFiles/snake.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/snake.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles 4
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 CMakeFiles/snake.dir/all
-	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles 0
 .PHONY : CMakeFiles/snake.dir/rule
 
 # Convenience name for target.
@@ -101,7 +101,7 @@ snake: CMakeFiles/snake.dir/rule
 # codegen rule for target.
 CMakeFiles/snake.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target snake"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles --progress-num=1,2,3,4 "Finished codegen for target snake"
 .PHONY : CMakeFiles/snake.dir/codegen
 
 # clean rule for target.

@@ -1,4 +1,5 @@
 #include "plateau.hpp"
+#include "Snake.hpp"
 #include <iostream>
 
 bool mur(Position const& posi, Plateau const& plateau) //Position et Plateau sont les types (comme int ou float) et posi et plateau sont les noms que je leur ai donnés. "&" pour pas utiliser une copie
@@ -10,16 +11,33 @@ bool mur(Position const& posi, Plateau const& plateau) //Position et Plateau son
     return false ;
 }
 
-void draw(Plateau const& plateau)
+// void draw_food(Snake const& serpent, Position const& food)
+// {
+//     if (!est_corps(serpent , food))
+//     {
+//         Position nourriture {rand() % (serpent.body.back() - serpent.body.front() + 1) + serpent.body.front()} ;
+//     }
+// }
+
+void draw(Plateau const& plateau, Snake const& serpent)
 {
-    for (int x {0} ; x < plateau.width ; x++)
+    for (int y {0} ; y < plateau.height ; y++) //attention à l'ordre x/y car à la fin de la boucle intérieur on revient à la ligne
     {
-        for (int y {0} ; y < plateau.height ; y++)
+        for (int x {0} ; x < plateau.width ; x++)
         {
             Position posit { x , y } ;
+            Position tete {serpent.body[0]} ;
             if (mur(posit , plateau))
             {
                 std::cout << "#" ;
+            }
+            else if (posit.x==tete.x && posit.y==tete.y)
+            {
+                std::cout << "O" ;
+            }
+            else if (est_corps(serpent , posit))
+            {
+                std::cout << "o" ;
             }
             else
             {

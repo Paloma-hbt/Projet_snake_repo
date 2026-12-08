@@ -52,10 +52,10 @@ RM = C:\Winlibs\mingw64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake
+CMAKE_SOURCE_DIR = C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build
+CMAKE_BINARY_DIR = C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/snake.dir/depend.make
@@ -72,46 +72,46 @@ CMakeFiles/snake.dir/codegen:
 .PHONY : CMakeFiles/snake.dir/codegen
 
 CMakeFiles/snake.dir/src/main.cpp.obj: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/main.cpp.obj: C:/Users/palom/OneDrive/IMAC/Info-prog_algo/C++/Projet_snake/src/main.cpp
+CMakeFiles/snake.dir/src/main.cpp.obj: C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/main.cpp
 CMakeFiles/snake.dir/src/main.cpp.obj: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake.dir/src/main.cpp.obj"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/main.cpp.obj -MF CMakeFiles\snake.dir\src\main.cpp.obj.d -o CMakeFiles\snake.dir\src\main.cpp.obj -c C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/snake.dir/src/main.cpp.obj"
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/main.cpp.obj -MF CMakeFiles\snake.dir\src\main.cpp.obj.d -o CMakeFiles\snake.dir\src\main.cpp.obj -c C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\main.cpp
 
 CMakeFiles/snake.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/main.cpp.i"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\main.cpp > CMakeFiles\snake.dir\src\main.cpp.i
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\main.cpp > CMakeFiles\snake.dir\src\main.cpp.i
 
 CMakeFiles/snake.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/main.cpp.s"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\main.cpp -o CMakeFiles\snake.dir\src\main.cpp.s
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\main.cpp -o CMakeFiles\snake.dir\src\main.cpp.s
 
 CMakeFiles/snake.dir/src/plateau.cpp.obj: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/plateau.cpp.obj: C:/Users/palom/OneDrive/IMAC/Info-prog_algo/C++/Projet_snake/src/plateau.cpp
+CMakeFiles/snake.dir/src/plateau.cpp.obj: C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/plateau.cpp
 CMakeFiles/snake.dir/src/plateau.cpp.obj: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake.dir/src/plateau.cpp.obj"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/plateau.cpp.obj -MF CMakeFiles\snake.dir\src\plateau.cpp.obj.d -o CMakeFiles\snake.dir\src\plateau.cpp.obj -c C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\plateau.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/snake.dir/src/plateau.cpp.obj"
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/plateau.cpp.obj -MF CMakeFiles\snake.dir\src\plateau.cpp.obj.d -o CMakeFiles\snake.dir\src\plateau.cpp.obj -c C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\plateau.cpp
 
 CMakeFiles/snake.dir/src/plateau.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/plateau.cpp.i"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\plateau.cpp > CMakeFiles\snake.dir\src\plateau.cpp.i
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\plateau.cpp > CMakeFiles\snake.dir\src\plateau.cpp.i
 
 CMakeFiles/snake.dir/src/plateau.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/plateau.cpp.s"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\plateau.cpp -o CMakeFiles\snake.dir\src\plateau.cpp.s
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\plateau.cpp -o CMakeFiles\snake.dir\src\plateau.cpp.s
 
 CMakeFiles/snake.dir/src/Snake.cpp.obj: CMakeFiles/snake.dir/flags.make
-CMakeFiles/snake.dir/src/Snake.cpp.obj: C:/Users/palom/OneDrive/IMAC/Info-prog_algo/C++/Projet_snake/src/Snake.cpp
+CMakeFiles/snake.dir/src/Snake.cpp.obj: C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/Snake.cpp
 CMakeFiles/snake.dir/src/Snake.cpp.obj: CMakeFiles/snake.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/snake.dir/src/Snake.cpp.obj"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Snake.cpp.obj -MF CMakeFiles\snake.dir\src\Snake.cpp.obj.d -o CMakeFiles\snake.dir\src\Snake.cpp.obj -c C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\Snake.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/snake.dir/src/Snake.cpp.obj"
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/snake.dir/src/Snake.cpp.obj -MF CMakeFiles\snake.dir\src\Snake.cpp.obj.d -o CMakeFiles\snake.dir\src\Snake.cpp.obj -c C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\Snake.cpp
 
 CMakeFiles/snake.dir/src/Snake.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/snake.dir/src/Snake.cpp.i"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\Snake.cpp > CMakeFiles\snake.dir\src\Snake.cpp.i
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\Snake.cpp > CMakeFiles\snake.dir\src\Snake.cpp.i
 
 CMakeFiles/snake.dir/src/Snake.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/snake.dir/src/Snake.cpp.s"
-	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\src\Snake.cpp -o CMakeFiles\snake.dir\src\Snake.cpp.s
+	C:\Winlibs\mingw64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\src\Snake.cpp -o CMakeFiles\snake.dir\src\Snake.cpp.s
 
 # Object files for target snake
 snake_OBJECTS = \
@@ -129,7 +129,7 @@ snake.exe: CMakeFiles/snake.dir/build.make
 snake.exe: CMakeFiles/snake.dir/linkLibs.rsp
 snake.exe: CMakeFiles/snake.dir/objects1.rsp
 snake.exe: CMakeFiles/snake.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable snake.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX executable snake.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\snake.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -141,6 +141,6 @@ CMakeFiles/snake.dir/clean:
 .PHONY : CMakeFiles/snake.dir/clean
 
 CMakeFiles/snake.dir/depend:
-	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build C:\Users\palom\OneDrive\IMAC\Info-prog_algo\C++\Projet_snake\build\CMakeFiles\snake.dir\DependInfo.cmake "--color=$(COLOR)" snake
+	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build C:\Users\palom\OneDrive\Documents\GitHub\Projet_snake_repo\build\CMakeFiles\snake.dir\DependInfo.cmake "--color=$(COLOR)" snake
 .PHONY : CMakeFiles/snake.dir/depend
 

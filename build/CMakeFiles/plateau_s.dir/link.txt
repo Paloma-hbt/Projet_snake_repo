@@ -1,3 +1,0 @@
-C:\Winlibs\mingw64\bin\cmake.exe -E rm -f CMakeFiles\plateau_s.dir/objects.a
-C:\Winlibs\mingw64\bin\ar.exe qc CMakeFiles\plateau_s.dir/objects.a @CMakeFiles\plateau_s.dir\objects1.rsp
-C:\Winlibs\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\plateau_s.dir/objects.a -Wl,--no-whole-archive -o plateau_s.exe -Wl,--out-implib,libplateau_s.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\plateau_s.dir\linkLibs.rsp

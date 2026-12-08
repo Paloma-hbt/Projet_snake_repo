@@ -20,6 +20,18 @@ void initialisation_snake(Snake& serpent, Position depart, int taille)
     }
 }
 
+bool est_corps(Snake const& serpent, Position const& point) //pour savoir si une position est un elt du corps du snake
+{
+    for (std::size_t i {0} ; i < serpent.body.size() ; i++)
+    {
+        if (serpent.body[i] == point)
+        {
+            return true ;
+        }
+    }
+    return false ;
+}
+
 void deplacerTete(Snake& serpent)
 {
     Position new_tete {serpent.body[0]} ;
