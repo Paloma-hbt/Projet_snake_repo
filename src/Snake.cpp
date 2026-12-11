@@ -53,3 +53,9 @@ void deplacerTete(Snake& serpent)
     }
     serpent.body.pop_back() ;
 }
+
+void mange(Snake& serpent)
+{
+    Position ancienne_queue {serpent.body.back()} ;
+    deplacerTete(serpent) ;
+}

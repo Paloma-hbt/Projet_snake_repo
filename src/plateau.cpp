@@ -13,7 +13,7 @@ bool mur(Position const& posi, Plateau const& plateau) //Position et Plateau son
 
 
 
-void draw(Plateau const& plateau, Snake const& serpent, Position const& food)
+void draw(Plateau const& plateau, Snake& serpent)
 {
     for (int y {0} ; y < plateau.height ; y++) //attention à l'ordre x/y car à la fin de la boucle intérieur on revient à la ligne
     {
@@ -33,17 +33,20 @@ void draw(Plateau const& plateau, Snake const& serpent, Position const& food)
             {
                 std::cout << "o" ;
             }
-            else if (!est_corps(serpent , food))
-            {
-                int x_food { std::rand() % (plateau.width+1)} ;
-                int y_food { std::rand() % (plateau.height+1) };
-                std::cout << "*" ;
-            }
             else
             {
                 std::cout << " " ;
             }
         }
         std::cout << std::endl ;
+    }
+}
+
+void spawn_food(Plateau const& plateau, Snake& serpent)
+{
+    Position food {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
+    if (!est_corps(serpent , food))
+    {
+        std::cout << "*" ;
     }
 }

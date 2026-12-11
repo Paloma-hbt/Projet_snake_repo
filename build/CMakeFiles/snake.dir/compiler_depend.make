@@ -517,6 +517,9 @@ CMakeFiles/snake.dir/src/plateau.cpp.obj: C:/Users/palom/OneDrive/Documents/GitH
   C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/plateau.hpp \
   C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/position.hpp
 
+CMakeFiles/snake.dir/src/position.cpp.obj: C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/position.cpp \
+  C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/position.hpp
+
 
 C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/main.cpp:
 
@@ -841,6 +844,8 @@ C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/os_defines.h:
 C:/Winlibs/mingw64/x86_64-w64-mingw32/include/sched.h:
 
 C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++allocator.h:
+
+C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/position.cpp:
 
 C:/Winlibs/mingw64/include/c++/16.2.0/x86_64-w64-mingw32/bits/c++config.h:
 

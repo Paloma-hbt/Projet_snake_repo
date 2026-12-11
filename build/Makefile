@@ -200,6 +200,30 @@ src/plateau.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/plateau.cpp.s
 .PHONY : src/plateau.cpp.s
 
+src/position.obj: src/position.cpp.obj
+.PHONY : src/position.obj
+
+# target to build an object file
+src/position.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/position.cpp.obj
+.PHONY : src/position.cpp.obj
+
+src/position.i: src/position.cpp.i
+.PHONY : src/position.i
+
+# target to preprocess a source file
+src/position.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/position.cpp.i
+.PHONY : src/position.cpp.i
+
+src/position.s: src/position.cpp.s
+.PHONY : src/position.s
+
+# target to generate assembly for a file
+src/position.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/position.cpp.s
+.PHONY : src/position.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -218,6 +242,9 @@ help:
 	@echo ... src/plateau.obj
 	@echo ... src/plateau.i
 	@echo ... src/plateau.s
+	@echo ... src/position.obj
+	@echo ... src/position.i
+	@echo ... src/position.s
 .PHONY : help
 
 

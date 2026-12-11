@@ -16,5 +16,11 @@
   "command": "C:\\Winlibs\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\snake.dir\\src\\Snake.cpp.obj -c C:\\Users\\palom\\OneDrive\\Documents\\GitHub\\Projet_snake_repo\\src\\Snake.cpp",
   "file": "C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/Snake.cpp",
   "output": "CMakeFiles/snake.dir/src/Snake.cpp.obj"
+},
+{
+  "directory": "C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/build",
+  "command": "C:\\Winlibs\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\snake.dir\\src\\position.cpp.obj -c C:\\Users\\palom\\OneDrive\\Documents\\GitHub\\Projet_snake_repo\\src\\position.cpp",
+  "file": "C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/src/position.cpp",
+  "output": "CMakeFiles/snake.dir/src/position.cpp.obj"
 }
 ]
