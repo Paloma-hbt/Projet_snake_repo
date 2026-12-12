@@ -13,3 +13,4 @@ bool mur(Position const& posi, Plateau const& plateau) ; //Position et Plateau s
 
 
 void draw(Plateau const& plateau, Snake& serpent) ;
+void spawn_food(Plateau const& plateau, Snake& serpent) ;

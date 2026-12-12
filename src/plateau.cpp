@@ -42,11 +42,22 @@ void draw(Plateau const& plateau, Snake& serpent)
     }
 }
 
-void spawn_food(Plateau const& plateau, Snake& serpent)
+// void spawn_food(Plateau const& plateau, Snake& serpent)
+// {
+//     Position food {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
+//     if (!est_corps(serpent , food))
+//     {
+//         std::cout << "*" ;
+//     }
+// }
+
+Position spawn_food(Plateau const& plateau, Snake const& serpent)
 {
-    Position food {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
-    if (!est_corps(serpent , food))
+    Position nourrit {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
+    while (est_corps(serpent , nourrit)) //ça remet une nourriture tant que la position aléatoire tombe sur le serpent
     {
-        std::cout << "*" ;
+        nourrit = {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
     }
+    std::cout << "*" ;
+    return nourrit ;
 }

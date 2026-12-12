@@ -10,6 +10,7 @@ int main()
     initialisation_snake(snake, {5,2}, 4) ; //on le remplit
     deplacerTete(snake) ;   
     draw(p,snake) ; //voir le plateau    
+    spawn_food(p, snake) ;
     
     return 0 ;
 }
