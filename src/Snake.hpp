@@ -3,12 +3,16 @@
 #include "position.hpp"
 //#include "plateau.hpp"
 
+struct Plateau ;
+
 enum class Direction {
     Up,
     Down,
     Left,
     Right
 };
+
+
 
 struct Snake
 {

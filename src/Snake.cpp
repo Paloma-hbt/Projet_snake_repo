@@ -1,6 +1,6 @@
 #include <iostream>
 #include "Snake.hpp"
-//#include "plateau.hpp"
+#include "plateau.hpp"
 #include "position.hpp"
 
 
@@ -47,20 +47,10 @@ void deplacerTete(Snake& serpent)
     {
         new_tete.x +=1 ;
     }
+    serpent.body.insert(serpent.body.begin(),new_tete); //faut pas oublier d'insérer la nouvelle tête
     serpent.body.pop_back() ;
 }
 
-// void mange(Snake& serpent, Position& food, Plateau const& plateau) //qd le serpent mange
-// {
-//     Position ancienne_queue {serpent.body.back()} ;
-//     deplacerTete(serpent) ;
-//     if (sur_food(serpent, food))
-//     {
-//         serpent.score +=1 ;
-//         serpent.body.push_back(ancienne_queue) ;
-//         spawn_food(plateau, serpent) ;
-//     }
-// }
 
 bool sur_food(Snake const& serpent, Position const& food) //pour savoir si une position est un elt du corps du snake
 {   
@@ -70,3 +60,26 @@ bool sur_food(Snake const& serpent, Position const& food) //pour savoir si une p
     }
     return false ;
 }
+
+void mange(Snake& serpent, Position& food, Plateau const& plateau) //qd le serpent mange
+{
+    Position ancienne_queue {serpent.body.back()} ;
+    serpent.score +=1 ;
+    serpent.body.push_back(ancienne_queue) ;
+    food = spawn_food(plateau, serpent);
+}
+
+
+
+
+// void mange(Snake& serpent, Position& food, Plateau const& plateau) //qd le serpent mange
+// {
+//     Position ancienne_queue {serpent.body.back()} ;
+//     deplacerTete(serpent) ;
+//     if (sur_food(serpent, food))
+//     {
+//         serpent.score +=1 ;
+//         serpent.body.push_back(ancienne_queue) ;
+//         food = spawn_food(plateau, serpent);
+//     }
+// }

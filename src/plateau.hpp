@@ -1,6 +1,8 @@
 #pragma once
 #include "position.hpp"
-//#include "Snake.hpp"
+#include "Snake.hpp"
+
+struct Snake;
 
 
 struct Plateau

@@ -17,9 +17,9 @@ int main() {
     terminal_ctrl::set_cursor_visibility(false);
 
     bool running {true};
-    Plateau p {15,10} ;           
+    Plateau p {25,20} ;           
     Snake serpent ; //serpent vide
-    initialisation_snake(serpent, {5,2}, 4) ;
+    initialisation_snake(serpent, Position{5,2}, 4) ;
     Position food {spawn_food(p, serpent)} ;
     
 
@@ -32,16 +32,16 @@ int main() {
         std::cout << "Snake template\n";
         std::cout << "Appuyez sur Echap pour quitter\n";
 
-        mange(serpent, food, p) ; //attention elle appelle deplacerTete donc pas besoin de la remettre
     
         // Vide toutes les touches en attente sans bloquer la boucle de jeu
         while (std::optional<terminal_ctrl::KeyCode> const key { terminal_ctrl::get_key_non_blocking() }) {
             if (*key == terminal_ctrl::KeyCode::KEY_ESCAPE) {
                 running = false;
             }
-            if (*key == terminal_ctrl::KeyCode::KEY_UP)
+            else if (*key == terminal_ctrl::KeyCode::KEY_UP)
             {
                 serpent.direction = Direction::Up ;
+                
             }
             else if (*key == terminal_ctrl::KeyCode::KEY_DOWN)
             {
@@ -60,7 +60,20 @@ int main() {
             }
         }
 
-        // mange(serpent, spawn_food(p, serpent), p) ;
+        deplacerTete(serpent);
+        if (sur_food(serpent, food))
+        {
+            mange(serpent, food, p);
+        }
+        if (mur(serpent.body[0], p))
+        {
+            running = false;
+        }
+        // if (est_corps(serpent, serpent.body[0]))
+        // {
+        //     running = false;
+        // }
+        // mange(serpent, food, p) ; //attention elle appelle deplacerTete donc pas besoin de la remettre
 
         // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu
         std::this_thread::sleep_for(std::chrono::milliseconds(100));
