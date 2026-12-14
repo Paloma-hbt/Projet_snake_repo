@@ -1,3 +1,5 @@
 C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/build/CMakeFiles/snake.dir
 C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/build/CMakeFiles/edit_cache.dir
 C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/build/CMakeFiles/rebuild_cache.dir
+C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/build/_deps/terminal_ctrl-build/CMakeFiles/edit_cache.dir
+C:/Users/palom/OneDrive/Documents/GitHub/Projet_snake_repo/build/_deps/terminal_ctrl-build/CMakeFiles/rebuild_cache.dir

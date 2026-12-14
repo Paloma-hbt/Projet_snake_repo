@@ -152,6 +152,30 @@ src/Snake.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/Snake.cpp.s
 .PHONY : src/Snake.cpp.s
 
+src/jeu.obj: src/jeu.cpp.obj
+.PHONY : src/jeu.obj
+
+# target to build an object file
+src/jeu.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/jeu.cpp.obj
+.PHONY : src/jeu.cpp.obj
+
+src/jeu.i: src/jeu.cpp.i
+.PHONY : src/jeu.i
+
+# target to preprocess a source file
+src/jeu.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/jeu.cpp.i
+.PHONY : src/jeu.cpp.i
+
+src/jeu.s: src/jeu.cpp.s
+.PHONY : src/jeu.s
+
+# target to generate assembly for a file
+src/jeu.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/jeu.cpp.s
+.PHONY : src/jeu.cpp.s
+
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
 
@@ -236,6 +260,9 @@ help:
 	@echo ... src/Snake.obj
 	@echo ... src/Snake.i
 	@echo ... src/Snake.s
+	@echo ... src/jeu.obj
+	@echo ... src/jeu.i
+	@echo ... src/jeu.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s

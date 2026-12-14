@@ -1,6 +1,7 @@
 #include <iostream>
 #include "Snake.hpp"
-#include "plateau.hpp"
+//#include "plateau.hpp"
+#include "position.hpp"
 
 
 void initialisation_snake(Snake& serpent, Position depart, int taille)
@@ -49,17 +50,17 @@ void deplacerTete(Snake& serpent)
     serpent.body.pop_back() ;
 }
 
-void mange(Snake& serpent, Position& food, Plateau const& plateau)
-{
-    Position ancienne_queue {serpent.body.back()} ;
-    deplacerTete(serpent) ;
-    if (sur_food(serpent, food))
-    {
-        serpent.score +=1 ;
-        serpent.body.push_back(ancienne_queue) ;
-        spawn_food(plateau, serpent) ;
-    }
-}
+// void mange(Snake& serpent, Position& food, Plateau const& plateau) //qd le serpent mange
+// {
+//     Position ancienne_queue {serpent.body.back()} ;
+//     deplacerTete(serpent) ;
+//     if (sur_food(serpent, food))
+//     {
+//         serpent.score +=1 ;
+//         serpent.body.push_back(ancienne_queue) ;
+//         spawn_food(plateau, serpent) ;
+//     }
+// }
 
 bool sur_food(Snake const& serpent, Position const& food) //pour savoir si une position est un elt du corps du snake
 {   

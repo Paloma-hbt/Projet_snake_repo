@@ -1,6 +1,7 @@
 #pragma once
 #include <vector>
 #include "position.hpp"
+//#include "plateau.hpp"
 
 enum class Direction {
     Up,
@@ -19,3 +20,5 @@ struct Snake
 void initialisation_snake(Snake& serpent, Position depart, int taille) ;
 bool est_corps(Snake const& serpent, Position const& point) ;
 void deplacerTete(Snake& serpent) ;
+void mange(Snake& serpent, Position& food, Plateau const& plateau) ;
+bool sur_food(Snake const& serpent, Position const& food) ;

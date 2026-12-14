@@ -11,6 +11,7 @@ set(CMAKE_MAKEFILE_DEPENDS
   "CMakeFiles/4.4.2/CMakeCXXCompiler.cmake"
   "CMakeFiles/4.4.2/CMakeRCCompiler.cmake"
   "CMakeFiles/4.4.2/CMakeSystem.cmake"
+  "_deps/terminal_ctrl-src/CMakeLists.txt"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/CMakeCXXInformation.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/CMakeGenericSystem.cmake"
@@ -22,6 +23,12 @@ set(CMAKE_MAKEFILE_DEPENDS
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/Compiler/GNU.cmake"
+  "C:/Winlibs/mingw64/share/cmake-4.4/Modules/ExternalProject/shared_internal_commands.cmake"
+  "C:/Winlibs/mingw64/share/cmake-4.4/Modules/FetchContent.cmake"
+  "C:/Winlibs/mingw64/share/cmake-4.4/Modules/FetchContent/CMakeLists.cmake.in"
+  "C:/Winlibs/mingw64/share/cmake-4.4/Modules/FindGit.cmake"
+  "C:/Winlibs/mingw64/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake"
+  "C:/Winlibs/mingw64/share/cmake-4.4/Modules/FindPackageMessage.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake"
   "C:/Winlibs/mingw64/share/cmake-4.4/Modules/Platform/Linker/GNU.cmake"
@@ -45,7 +52,9 @@ set(CMAKE_MAKEFILE_OUTPUTS
 
 # Byproducts of CMake generate step:
 set(CMAKE_MAKEFILE_PRODUCTS
+  "_deps/terminal_ctrl-subbuild/CMakeLists.txt"
   "CMakeFiles/CMakeDirectoryInformation.cmake"
+  "_deps/terminal_ctrl-build/CMakeFiles/CMakeDirectoryInformation.cmake"
   )
 
 # Dependency information for all targets:
