@@ -12,13 +12,13 @@ enum class Direction {
 };
 
 
-
 struct Snake
 {
     std::vector<Position> body ;
     Direction direction ;
     int score {0};
 };
+
 
 void initialisation_snake(Snake& serpent, Position depart, int taille) ;
 bool est_corps(Snake const& serpent, Position const& point) ;

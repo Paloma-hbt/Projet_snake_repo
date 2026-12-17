@@ -3,9 +3,9 @@
 //#include "position.hpp"
 #include <iostream>
 
-bool mur(Position const& posi, Plateau const& plateau) //Position et Plateau sont les types (comme int ou float) et posi et plateau sont les noms que je leur ai donnés. "&" pour pas utiliser une copie
+bool mur(Position const& posi, Plateau const& plateau) 
 {
-    if (posi.x<=0 || posi.x>=plateau.width-1 || posi.y<=0 || posi.y>=plateau.height-1) //posi.x/posi.y c'est pour la position et plateau.width/height c'est car width et height sont définies dans la stuct Plateau donc on les prend de là-bas
+    if (posi.x<=0 || posi.x>=plateau.width-1 || posi.y<=0 || posi.y>=plateau.height-1)  
     {
         return true ;
     }
@@ -23,7 +23,7 @@ Position spawn_food(Plateau const& plateau, Snake const& serpent)
 }
 
 
-void draw(Plateau const& plateau, Snake& serpent, Position const& food)
+void draw(Plateau const& plateau, Snake& serpent, Position const& food, Position enn)
 {
     for (int y {0} ; y < plateau.height ; y++) //attention à l'ordre x/y car à la fin de la boucle intérieur on revient à la ligne
     {
@@ -46,6 +46,10 @@ void draw(Plateau const& plateau, Snake& serpent, Position const& food)
             else if (x == food.x && y == food.y)
             {
                 std::cout << "*";
+            }
+            else if (x == enn.x && y == enn.y)
+            {
+                std::cout << "Z";
             }
             else
             {

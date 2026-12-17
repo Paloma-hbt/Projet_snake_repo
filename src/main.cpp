@@ -1,6 +1,6 @@
 #include "plateau.hpp"
 #include "Snake.hpp"
-//#include "position.hpp"
+#include "ennemi.hpp"
 #include <chrono>
 #include <iostream>
 #include <thread>
@@ -70,14 +70,16 @@ int main() {
         p = Plateau{30, 20};
     }         
     Snake serpent ; //serpent vide
+    Ennemi ennemi ;
     initialisation_snake(serpent, Position{5,2}, 3) ;
+    initialisation_ennemi(ennemi, Position{8,10}) ;
     Position food {spawn_food(p, serpent)} ;
     
 
     while (running) {
         // Efface l'écran et replace le curseur en haut à gauche
         terminal_ctrl::clear_screen();
-        draw(p,serpent,food) ; //voir le plateau
+        draw(p,serpent,food, ennemi.posi) ; //voir le plateau
         // terminal_ctrl::set_cursor_position(1, p.height + 3);
         // std::cout << "Food : " << food.x << ", " << food.y << "   ";
         terminal_ctrl::set_cursor_position(1, p.height + 2);
@@ -114,6 +116,7 @@ int main() {
         }
 
         deplacerTete(serpent);
+        deplacerEnnemi(ennemi,p);
         
         if (sur_food(serpent, food))
         {
@@ -123,10 +126,10 @@ int main() {
         {
             running = false;
         }
-        // if (est_corps(serpent, serpent.body[0]))
-        // {
-        //     running = false;
-        // }
+        if (est_corps(serpent, ennemi.posi))
+        {
+            running = false;
+        }
         // mange(serpent, food, p) ; //attention elle appelle deplacerTete donc pas besoin de la remettre
 
         // Simule une frame avec une pause: ajustez la durée pour changer la vitesse du jeu

@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/snake.dir/src/Snake.cpp.obj"
   "CMakeFiles/snake.dir/src/Snake.cpp.obj.d"
+  "CMakeFiles/snake.dir/src/ennemi.cpp.obj"
+  "CMakeFiles/snake.dir/src/ennemi.cpp.obj.d"
   "CMakeFiles/snake.dir/src/main.cpp.obj"
   "CMakeFiles/snake.dir/src/main.cpp.obj.d"
   "CMakeFiles/snake.dir/src/plateau.cpp.obj"

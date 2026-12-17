@@ -152,6 +152,30 @@ src/Snake.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/Snake.cpp.s
 .PHONY : src/Snake.cpp.s
 
+src/ennemi.obj: src/ennemi.cpp.obj
+.PHONY : src/ennemi.obj
+
+# target to build an object file
+src/ennemi.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/ennemi.cpp.obj
+.PHONY : src/ennemi.cpp.obj
+
+src/ennemi.i: src/ennemi.cpp.i
+.PHONY : src/ennemi.i
+
+# target to preprocess a source file
+src/ennemi.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/ennemi.cpp.i
+.PHONY : src/ennemi.cpp.i
+
+src/ennemi.s: src/ennemi.cpp.s
+.PHONY : src/ennemi.s
+
+# target to generate assembly for a file
+src/ennemi.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\snake.dir\build.make CMakeFiles/snake.dir/src/ennemi.cpp.s
+.PHONY : src/ennemi.cpp.s
+
 src/main.obj: src/main.cpp.obj
 .PHONY : src/main.obj
 
@@ -236,6 +260,9 @@ help:
 	@echo ... src/Snake.obj
 	@echo ... src/Snake.i
 	@echo ... src/Snake.s
+	@echo ... src/ennemi.obj
+	@echo ... src/ennemi.i
+	@echo ... src/ennemi.s
 	@echo ... src/main.obj
 	@echo ... src/main.i
 	@echo ... src/main.s
