@@ -16,10 +16,15 @@ int main() {
     // Cache le curseur pour éviter les clignotements pendant le redessin.
     terminal_ctrl::set_cursor_visibility(false);
 
+    std::cout << "Bienvenue dans le jeu du Snake\n" << "Choisissez la taille du plateau :\n" << 
+    "1. Petit (15x15)\n" <<
+    "2. Moyen (20x20)\n" <<
+    "3. Grand (30x20)\n";
+
     bool running {true};
     Plateau p {25,20} ;           
     Snake serpent ; //serpent vide
-    initialisation_snake(serpent, Position{5,2}, 4) ;
+    initialisation_snake(serpent, Position{5,2}, 3) ;
     Position food {spawn_food(p, serpent)} ;
     
 
