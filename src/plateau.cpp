@@ -12,9 +12,18 @@ bool mur(Position const& posi, Plateau const& plateau) //Position et Plateau son
     return false ;
 }
 
+Position spawn_food(Plateau const& plateau, Snake const& serpent)
+{
+    Position food {1+std::rand() % (plateau.width-2) , 1+std::rand() % (plateau.height-2)} ; //attention faut pas que ça commence à 1 car mur, pareil pour width/height
+    if (est_corps(serpent,food) || mur(food, plateau))
+    {
+        food = {1+std::rand() % (plateau.width-2) , 1+std::rand() % (plateau.height-2)} ;
+    }
+    return food ;
+}
 
 
-void draw(Plateau const& plateau, Snake& serpent)
+void draw(Plateau const& plateau, Snake& serpent, Position const& food)
 {
     for (int y {0} ; y < plateau.height ; y++) //attention à l'ordre x/y car à la fin de la boucle intérieur on revient à la ligne
     {
@@ -34,6 +43,10 @@ void draw(Plateau const& plateau, Snake& serpent)
             {
                 std::cout << "o" ;
             }
+            else if (x == food.x && y == food.y)
+            {
+                std::cout << "*";
+            }
             else
             {
                 std::cout << " " ;
@@ -44,13 +57,3 @@ void draw(Plateau const& plateau, Snake& serpent)
 }
 
 
-Position spawn_food(Plateau const& plateau, Snake const& serpent)
-{
-    Position nourrit {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
-    while (est_corps(serpent , nourrit)) //ça remet une nourriture tant que la position aléatoire tombe sur le serpent
-    {
-        nourrit = {std::rand() % (plateau.width+1) , std::rand() % (plateau.height+1)} ;
-    }
-    std::cout << "*" ;
-    return nourrit ;
-}

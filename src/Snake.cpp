@@ -28,6 +28,18 @@ bool est_corps(Snake const& serpent, Position const& point) //pour savoir si une
     return false ;
 }
 
+bool collision(Snake const& serpent, Position const& point) //pour savoir si une position est un elt du corps du snake
+{
+    for (std::size_t i {1} ; i < serpent.body.size() ; i++)
+    {
+        if (serpent.body[i] == point)
+        {
+            return true ;
+        }
+    }
+    return false ;
+}
+
 void deplacerTete(Snake& serpent)
 {
     Position new_tete {serpent.body[0]} ;
@@ -47,6 +59,7 @@ void deplacerTete(Snake& serpent)
     {
         new_tete.x +=1 ;
     }
+    
     serpent.body.insert(serpent.body.begin(),new_tete); //faut pas oublier d'insérer la nouvelle tête
     serpent.body.pop_back() ;
 }
@@ -69,17 +82,3 @@ void mange(Snake& serpent, Position& food, Plateau const& plateau) //qd le serpe
     food = spawn_food(plateau, serpent);
 }
 
-
-
-
-// void mange(Snake& serpent, Position& food, Plateau const& plateau) //qd le serpent mange
-// {
-//     Position ancienne_queue {serpent.body.back()} ;
-//     deplacerTete(serpent) ;
-//     if (sur_food(serpent, food))
-//     {
-//         serpent.score +=1 ;
-//         serpent.body.push_back(ancienne_queue) ;
-//         food = spawn_food(plateau, serpent);
-//     }
-// }
