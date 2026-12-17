@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Snake - Console externe",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/snake.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/build",
+            "externalConsole": true,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/Winlibs/mingw64/bin/gdb.exe"
+        }
+    ]
+}
